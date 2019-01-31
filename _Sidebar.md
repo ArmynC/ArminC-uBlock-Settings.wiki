@@ -2,9 +2,6 @@
 
 ### > **[Home](https://github.com/ArmynC/ArminC-AutoExec/wiki)**
 
-### Articles
-
-
 ### Development Guide
 
 * [Contributing Guide](https://github.com/ArmynC/ArminC-uBlock-Settings/tree/master/docs/CONTRIBUTING.md)
