@@ -1,4 +1,4 @@
-![A](https://arminc.tk/resources/a.png)
+![A](https://arminc.cf/resources/a.png)
 
 ### > **[Home](https://github.com/ArmynC/ArminC-uBlock-Settings/wiki)**
 
